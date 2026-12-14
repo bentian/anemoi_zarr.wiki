@@ -1,2 +1,0 @@
-- [Anemoi dataset architecture](https://chatgpt.com/s/t_6b06c3671c608191a7976876cbe82944)
-- [Anemoi_zarr architecture](https://chatgpt.com/s/t_6b06c314d6e88191acef7abeb3fefb87)
